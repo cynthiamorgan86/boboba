@@ -1,0 +1,44 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background: white;
+    margin: 20px;
+}
+h1 {
+    text-align: center;
+    color: #ff8f00;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+h2 {
+    text-align: center;
+    color: #ff8f00;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+ol {
+    margin: 20px auto;
+    width: 60%;
+}
+li {
+    margin: 20px;
+    padding: 10px;
+    border: 2px solid #ff8f00;
+    border-radius: 10px;
+}
+li:hover {
+    background: greenyellow;
+}
+img {
+    display: block;
+    margin: 20px auto;
+    width: 250px;
+    border-radius: 12px;
+}
+button {
+    text-align: center;
+    color: #ff8f00;
+    background-color: green;
+    border-radius: 10px;
+    margin-left: 510px;
+    height: 40px;
+    width: 110px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
